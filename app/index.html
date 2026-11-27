@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUTLINE — Black Friday deals, checked at the store</title>
+<meta name="description" content="A hand-checked board of live Black Friday 2026 deals: every price read from the retailer's own product page, with the usual price, the discount, a verdict and the minute we checked it.">
+<meta name="theme-color" content="#faf7f0">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/app.css">
+<script type="module" src="scripts/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the deals</a>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="wordmark" href="#/" aria-label="CUTLINE home">
+      <span class="wordmark__mark" aria-hidden="true"></span>
+      <span class="wordmark__text">CUTLINE</span>
+      <span class="wordmark__sub">Deal desk</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="board">Deals</a>
+      <a href="#/drops" data-nav="drops"><span class="nav__long">Biggest drops</span><span class="nav__short">Drops</span></a>
+      <a href="#/method" data-nav="method"><span class="nav__long">How we check</span><span class="nav__short">Method</span></a>
+    </nav>
+    <p class="stamp-pill" id="checked-pill" title="When the board was last checked against the stores"></p>
+  </div>
+</header>
+
+<div class="tape" id="tape" aria-label="Latest price cuts">
+  <div class="tape__label"><span class="dot" aria-hidden="true"></span>LIVE BOARD</div>
+  <div class="tape__track" id="tape-track"></div>
+</div>
+
+<main id="view"></main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <p class="footer__brand"><span class="wordmark__mark" aria-hidden="true"></span> CUTLINE</p>
+      <p class="footer__note">A Black Friday board for shoppers who check. Hand-built for the make.fun <em>black-friday-deal-finder-01</em> bounty.</p>
+    </div>
+    <div class="footer__col">
+      <h2>No invented deals</h2>
+      <p class="footer__note">Every card names the store, the product page we read, the sale price, the usual price and the minute it was checked. Nothing here is estimated, averaged or rounded up from an ad scan.</p>
+    </div>
+    <div class="footer__col">
+      <h2>Prices move</h2>
+      <p class="footer__note">Retailers reprice hourly through Cyber Monday. The timestamp on each deal is when the store showed that price; open the link to confirm it is still live.</p>
+    </div>
+  </div>
+  <p class="footer__legal">No affiliate links, no sponsored placements. Store names and product names belong to their owners; prices belong to the stores that set them.</p>
+</footer>
+</body>
+</html>

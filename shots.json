@@ -1,0 +1,6 @@
+[
+  { "file": "1-board.png", "path": "#/", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "2-filters.png", "path": "#/?q=nike&cut=30&store=Zappos", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "3-deal.png", "path": "#/deal/beats-studio-pro", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "4-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
